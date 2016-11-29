@@ -8,7 +8,9 @@ Some tools are required for developing with Vue Admin. You will need:
 * Git
 
 Nodejs and NPM are available here: [Nodejs.org](https://nodejs.org)
+
 [Git for Windows](https://git-for-windows.github.io/)
+
 [Git for Mac](https://git-scm.com/download/mac)
 
 ***
