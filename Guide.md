@@ -5,8 +5,11 @@
 Some tools are required for developing with Vue Admin. You will need:
 * Nodejs >= v5
 * NPM >= v3
+* Git
 
 Nodejs and NPM are available here: [Nodejs.org](https://nodejs.org)
+[Git for Windows](https://git-for-windows.github.io/)
+[Git for Mac](https://git-scm.com/download/mac)
 
 ***
 ### Get Repository
@@ -20,3 +23,6 @@ Execute `git clone git@github.com:vue-bulma/vue-admin.git` in your GitBash or co
 * Download the zip file from browser.
 
 Visit [Vue Admin Download](https://github.com/vue-bulma/vue-admin/archive/master.zip)
+
+***
+### Install Dependencies
