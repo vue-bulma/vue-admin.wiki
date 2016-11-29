@@ -19,4 +19,4 @@ Execute `git clone git@github.com:vue-bulma/vue-admin.git` in your GitBash or co
 
 * Download the zip file from browser.
 
-Visit 
+Visit [Vue Admin Download](https://github.com/vue-bulma/vue-admin/archive/master.zip)
