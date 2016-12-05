@@ -42,5 +42,7 @@ npm install
 ### Run Project Locally
 
 There are several commands you can use for running Vue Admin locally in different environment.
+
 > `npm run dev` will open your default browser and run project in develop mode. You will be able to make your changes 
+
 > `npm run build` will package your source code into `/dist` directory for production deployment.
