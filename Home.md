@@ -11,6 +11,22 @@ Made with :heart: by Fandong Cai and contributors
 * Rich Components or See vue-bulma
 * Based on the awesome third-party libraries
 
+***
+
+### Browser Support
+According to [Bulma Browser Support](https://github.com/jgthms/bulma#browser-support), Vue-Admin shall be compatible with:
+
+* Chrome
+* Edge
+* Firefox
+* Internet Explorer (10+)
+* Opera
+* Safari
+
+_But for the time being Internet Explorer is not supported._
+
+***
+
 ### Want to use Vue Admin with Vue 1.0+ version? 
 Checkout the [Vue-v1](https://github.com/vue-bulma/vue-admin/tree/vue-v1/).
 
