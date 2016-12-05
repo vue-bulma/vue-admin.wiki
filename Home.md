@@ -14,6 +14,7 @@ Made with :heart: by Fandong Cai and contributors
 ***
 
 ### Browser Support
+
 According to [Bulma Browser Support](https://github.com/jgthms/bulma#browser-support), Vue-Admin shall be compatible with:
 
 * Chrome
@@ -23,7 +24,9 @@ According to [Bulma Browser Support](https://github.com/jgthms/bulma#browser-sup
 * Opera
 * Safari
 
-_But for the time being Internet Explorer is not supported._
+_But for the time being Internet Explorer (10+) is not supported._
+
+Therefore modern browsers (eg. Chrome, Safari or Edge) are recommended.
 
 ***
 
