@@ -20,13 +20,27 @@ Git is available here:
 
 There are several approaches.
 
-* Clone the source code with Git.
+1. Clone the source code with Git:
 
-Execute `git clone git@github.com:vue-bulma/vue-admin.git` in your GitBash or command line.
+   _Execute `git clone git@github.com:vue-bulma/vue-admin.git` in your GitBash or command line._
 
-* Download the zip file from browser.
+2. Download the zip file from browser:
 
-Visit [Vue Admin Download](https://github.com/vue-bulma/vue-admin/archive/master.zip)
+   _Visit [Vue Admin Download](https://github.com/vue-bulma/vue-admin/archive/master.zip)_
 
 ***
 ### Install Dependencies
+
+After you got repository, change work directory and install dependencies by executing following commands **in Git Bash**:
+
+```
+cd vue-admin
+npm install
+```
+
+***
+### Run Project Locally
+
+There are several commands you can use for running Vue Admin locally in different environment.
+> `npm run dev` will open your default browser and run project in develop mode. You will be able to make your changes 
+> `npm run build` will package your source code into `/dist` directory for production deployment.
