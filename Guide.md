@@ -46,3 +46,25 @@ There are several commands you can use for running Vue Admin locally in differen
 > `npm run dev` will open your default browser and run project in develop mode. You will be able to make your changes 
 
 > `npm run build` will package your source code into `/dist` directory for production deployment.
+
+
+***
+### Run Project with Electron
+
+[Electron](http://electron.atom.io/) can build desktop application based on web project without being tangled up in compatibility issue.
+
+Command for running Vue Admin as an Electron app is provided, but you need to install electron globally by executing
+
+> `npm install electron -g`
+
+Here is a way that can accelerate Electron installation on Windows.
+> Download the compatible zip file from [electron release](https://github.com/electron/electron/releases) or [electron mirror](https://npm.taobao.org/mirrors/electron)
+
+> Put the file under directory C:\Users\YOURUSERNAME\.electron
+
+> execute `npm install electron -g` now.
+
+Once the process ends, execute `electron` and an Electron form will be opened. 
+Then you can run this command under project directory
+
+> `npm run electron` will build the project and show you an desktop application with Vue Admin.
