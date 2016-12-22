@@ -60,7 +60,7 @@ Command for running Vue Admin as an Electron app is provided, but you need to in
 Here is a way that can accelerate Electron installation on Windows.
 > Download the compatible zip file from [electron release](https://github.com/electron/electron/releases) or [electron mirror](https://npm.taobao.org/mirrors/electron)
 
-> Put the file under directory C:\Users\YOURUSERNAME\.electron
+> Put the file under directory C:\Users\YOURUSERNAME\\.electron
 
 > execute `npm install electron -g` now.
 
