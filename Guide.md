@@ -6,6 +6,7 @@ Some tools are required for developing with Vue Admin. You will need:
 * Nodejs v5.x
 * NPM v3.x
 * Git
+* Python 2.7
 
 Nodejs and NPM are available here: [Nodejs.org](https://nodejs.org) version 5.x
 
@@ -14,6 +15,8 @@ Git is available here:
 [Git for Windows](https://git-for-windows.github.io/)
 
 [Git for Mac](https://git-scm.com/download/mac)
+
+As described in [node-gyp installation](https://github.com/nodejs/node-gyp#installation), Python 3.x.x is not supported
 
 ***
 ### Get Repository
