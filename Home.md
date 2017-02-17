@@ -34,3 +34,7 @@ Therefore modern browsers (eg. Chrome, Safari or Edge) are recommended.
 Checkout the [Vue-v1](https://github.com/vue-bulma/vue-admin/tree/vue-v1/).
 
 * Support IE10+
+
+### Want to integrate components of Vue Admin to your own project?
+
+Please check [Vue Bulma](https://github.com/vue-bulma)
