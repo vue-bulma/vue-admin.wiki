@@ -38,16 +38,21 @@ Checkout the [Vue-v1](https://github.com/vue-bulma/vue-admin/tree/vue-v1/).
 ### Want to integrate components of Vue Admin to your own project?
 
 Please check this component list of [Vue Bulma](https://github.com/vue-bulma)
+  - [vue-bulma-brace](https://github.com/vue-bulma/brace): Code editor component based on brace.
   - [vue-bulma-breadcrumb](https://github.com/vue-bulma/breadcrumb): Breadcrumb component
   - [vue-bulma-collapse](https://github.com/vue-bulma/collapse): Collapse component
+  - [vue-bulma-card](https://github.com/vue-bulma/card): Card component
   - [vue-bulma-chartjs](https://github.com/vue-bulma/chartjs): Chartjs component. Based on chart.js
   - [vue-bulma-chartist](https://github.com/vue-bulma/chartist): Chartist component. Based on Chartist
   - [vue-bulma-datepicker](https://github.com/vue-bulma/datepicker): Datepicker component. Based on flatpickr
+  - [vue-bulma-lory](https://github.com/vue-bulma/lory): Touch enabled minimalistic slider. Based on lory.
   - [vue-bulma-message](https://github.com/vue-bulma/message): Message component
   - [vue-bulma-modal](https://github.com/vue-bulma/modal): Modal component
   - [vue-bulma-notification](https://github.com/vue-bulma/notification): Notification component
+  - [vue-bulma-piety](https://github.com/vue-bulma/peity): Component that provides beautiful mini graphs. Based on peity
   - [vue-bulma-progress-bar](https://github.com/vue-bulma/progress-bar): ProgressBar component
   - [vue-bulma-progress-tracker](https://github.com/vue-bulma/progress-tracker): ProgressTracker component. Based on progress-tracker
+  - [vue-bulma-quill](https://github.com/vue-bulma/quill): Your powerful, rich text editor. Based on quilljs
   - [vue-bulma-rating](https://github.com/vue-bulma/rating): Rating component. Based on starability.css
   - [vue-bulma-slider](https://github.com/vue-bulma/slider): Slider component
   - [vue-bulma-switch](https://github.com/vue-bulma/switch): Switch component
