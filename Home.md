@@ -37,4 +37,20 @@ Checkout the [Vue-v1](https://github.com/vue-bulma/vue-admin/tree/vue-v1/).
 
 ### Want to integrate components of Vue Admin to your own project?
 
-Please check [Vue Bulma](https://github.com/vue-bulma)
+Please check this component list of [Vue Bulma](https://github.com/vue-bulma)
+  - [vue-bulma-breadcrumb](https://github.com/vue-bulma/breadcrumb): Breadcrumb component
+  - [vue-bulma-collapse](https://github.com/vue-bulma/collapse): Collapse component
+  - [vue-bulma-chartjs](https://github.com/vue-bulma/chartjs): Chartjs component. Based on chart.js
+  - [vue-bulma-chartist](https://github.com/vue-bulma/chartist): Chartist component. Based on Chartist
+  - [vue-bulma-datepicker](https://github.com/vue-bulma/datepicker): Datepicker component. Based on flatpickr
+  - [vue-bulma-message](https://github.com/vue-bulma/message): Message component
+  - [vue-bulma-modal](https://github.com/vue-bulma/modal): Modal component
+  - [vue-bulma-notification](https://github.com/vue-bulma/notification): Notification component
+  - [vue-bulma-progress-bar](https://github.com/vue-bulma/progress-bar): ProgressBar component
+  - [vue-bulma-progress-tracker](https://github.com/vue-bulma/progress-tracker): ProgressTracker component. Based on progress-tracker
+  - [vue-bulma-rating](https://github.com/vue-bulma/rating): Rating component. Based on starability.css
+  - [vue-bulma-slider](https://github.com/vue-bulma/slider): Slider component
+  - [vue-bulma-switch](https://github.com/vue-bulma/switch): Switch component
+  - [vue-bulma-tabs](https://github.com/vue-bulma/tabs): Tabs component
+  - [vue-bulma-tooltip](https://github.com/vue-bulma/tooltip): Tooltip component. Based on hint.css
+  - [vue-bulma-expanding](https://github.com/vue-bulma/expanding): The Expanding Transition Component
