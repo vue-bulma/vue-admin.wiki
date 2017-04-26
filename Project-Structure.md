@@ -32,7 +32,7 @@ The default template of Vue cli is using [Webpack](http://webpack.github.io/) as
 │  ├── webpack.base.config.js
 │  ├── webpack.dev.config.js
 │  ├── webpack.prod.config.js
-├── client/
+├── config/
 │  ├── dev.env.js
 │  ├── index.js
 │  ├── prod.env.js
